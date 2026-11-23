@@ -12,6 +12,7 @@ through tasks end to end.
 | [Desktop app](Desktop-app) | do all of that from the GUI (Windows, macOS, Linux) |
 | [Baking AMIs](Baking-AMIs) | build AMIs by hand, with Packer, or by running your existing build script unmodified |
 | [Networking](Networking) | connect instances to each other, and reach them from your computer by name |
+| [Stacks](Stacks) | describe a whole environment (VPCs, security groups, instances, readiness) in one file and bring it up with one command |
 | [Multi-tier testing](Multi-tier-testing) | run an app and its databases together in a VPC that mirrors production |
 | [Troubleshooting](Troubleshooting) | fix something that doesn't work |
 | [Architecture](Architecture) | understand how it works, or contribute |

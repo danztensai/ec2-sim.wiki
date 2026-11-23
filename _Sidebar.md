@@ -6,6 +6,7 @@
 - [Desktop app](Desktop-app)
 - [Baking AMIs](Baking-AMIs)
 - [Networking](Networking)
+- [Stacks](Stacks)
 - [Multi-tier testing](Multi-tier-testing)
 - [Troubleshooting](Troubleshooting)
 - [Architecture](Architecture)
